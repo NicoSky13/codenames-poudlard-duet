@@ -1,0 +1,6 @@
+node_modules
+dist
+.git
+*.HEIC
+2026*.jpg
+maquettes
