@@ -16,12 +16,6 @@ npm run dev
 npm test
 ```
 
-## Blasons
-
-Déposer `gryffondor.png`, `serpentard.png`, `serdaigle.png` et `poufsouffle.png` dans
-`src/blasons/` pour les utiliser dans le sélecteur. Ces fichiers sont ignorés par Git ;
-sans eux, un écu avec l'initiale de la maison est affiché.
-
 ## Déploiement
 
 - **GitHub Pages** : automatique à chaque push sur `main` (`.github/workflows/deploy.yml`).
